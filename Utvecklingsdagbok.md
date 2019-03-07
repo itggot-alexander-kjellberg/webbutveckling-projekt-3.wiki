@@ -11,3 +11,5 @@ ska jag vara ärlig så tror jag att jag glömde använda <mainvaror></main> fö
 gjorde en produktsida som saknar lite kontent och en footer
 
 jag ska göra about sidan och försöka göra klart footer och kontent på samtliga sidor
+
+Precis påbörjat gruuuunder för about. Har stött på problem med att pusha i github
