@@ -4,3 +4,5 @@ gjort skisser för mobil och börjat på sidan har inte dokumenterat allt efters
 har även gjort en kundkorg sida med all dess css
 
 jag ska göra en produktsida
+
+ska jag vara ärlig så tror jag att jag glömde använda <mainvaror></main> för när jag gjorde den sidan.
