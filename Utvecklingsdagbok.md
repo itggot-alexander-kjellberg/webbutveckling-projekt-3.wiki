@@ -6,3 +6,5 @@ har även gjort en kundkorg sida med all dess css
 jag ska göra en produktsida
 
 ska jag vara ärlig så tror jag att jag glömde använda <mainvaror></main> för när jag gjorde den sidan.
+
+gjorde en produktsida som saknar lite kontent och en footer
