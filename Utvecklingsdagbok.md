@@ -1,4 +1,5 @@
-2019-03-07
+###2019-03-07
+
 gjort skisser för mobil och börjat på sidan har inte dokumenterat allt eftersom jag hade missat att forka.
 
 har även gjort en kundkorg sida med all dess css
@@ -8,3 +9,5 @@ jag ska göra en produktsida
 ska jag vara ärlig så tror jag att jag glömde använda <mainvaror></main> för när jag gjorde den sidan.
 
 gjorde en produktsida som saknar lite kontent och en footer
+
+jag ska göra about sidan och försöka göra klart footer och kontent på samtliga sidor
