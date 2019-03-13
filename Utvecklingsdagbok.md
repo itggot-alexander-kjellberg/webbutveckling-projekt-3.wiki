@@ -1,3 +1,10 @@
+### 2019-03-13
+Gjort lite ändringar i desktop skissen. Gjort layout i desktopens index.html. 
+
+Jag ska göra headers layout för desktop 
+
+Jag har problem med att kategoriknappen inte gör som jag vill
+
 ### 2019-03-12
 Fyllde about med kontent
 
