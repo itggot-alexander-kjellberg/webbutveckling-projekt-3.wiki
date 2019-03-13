@@ -1,5 +1,5 @@
 ### 2019-03-13
-Gjort lite ändringar i desktop skissen. Gjort layout i desktopens index.html. 
+Gjort lite ändringar i desktop skissen. Gjort layout i desktopens index.html. Gjort mer desktop skisser. Gjort klart grund mallen för about.html och börjat liiiite smått på byxor.html
 
 Jag ska göra headers layout för desktop 
 
