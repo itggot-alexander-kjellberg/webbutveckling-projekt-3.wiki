@@ -1,3 +1,7 @@
+ANTEKNING:
+Förkorta css och html genom att söka fram, margin, padding och display för att se om du kan minska ner mängden kod
+
+
 ### 2019-03-13
 Gjort lite ändringar i desktop skissen. Gjort layout i desktopens index.html. Gjort mer desktop skisser. Gjort klart grund mallen för about.html och börjat liiiite smått på byxor.html
 
