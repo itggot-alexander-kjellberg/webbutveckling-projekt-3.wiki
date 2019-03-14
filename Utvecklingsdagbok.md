@@ -1,3 +1,10 @@
+### 2019-03-14
+Jag gjorde mycket på produkt sidan
+
+Jag har måste fixa underkategorierna på alla sidor samt hitta ett sätta bakgrund på underkategorierna
+
+Jag stötte på problem med att min byxbild blev för pixlig så jag bytte den mot en bild på en tändare
+
 ANTEKNING:
 Förkorta css och html genom att söka fram, margin, padding och display för att se om du kan minska ner mängden kod
 
