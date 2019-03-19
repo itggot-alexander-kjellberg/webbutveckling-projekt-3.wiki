@@ -1,3 +1,8 @@
+### 2019-03-19
+Påbörjade layout för kundkorgen
+
+Ska fylla i all content och ska fortfarande fixa content
+
 ### 2019-03-14
 Jag gjorde mycket på produkt sidan
 
