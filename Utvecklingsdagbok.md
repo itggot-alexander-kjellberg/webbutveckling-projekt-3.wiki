@@ -1,3 +1,10 @@
+### 2019-03-21
+Gjorde mycket på kundkorg sidan
+
+Fick stora problem med kundkorgsidan eftersom jag märkte att på moblile så har jag lagt grejer hejvilt utan att använda ett vättigt grid/flex
+
+Nästa gång ska jag göra klar kundkorgens layout
+
 ### 2019-03-19
 Påbörjade layout för kundkorgen
 
