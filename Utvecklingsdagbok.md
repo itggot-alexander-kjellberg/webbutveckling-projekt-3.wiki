@@ -1,3 +1,15 @@
+### 2019-03-28 - Full utverdering
+Vad blev jag stoltast över?
+Vad var svårast?
+Vilka förställningar kan du göra?
+
+### 2019-03-28
+Layout är klart på samtliga sidor förutom varor.html i mobile som från ingenstans fick fnatt.
+
+Det Saknas fortfarande relativt mycket content som ska fyllas i staaax
+
+Jag har inte haft några problem direkt.
+
 ### 2019-03-21
 Gjorde mycket på kundkorg sidan
 
