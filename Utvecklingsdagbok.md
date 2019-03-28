@@ -3,6 +3,7 @@
 JavaScripten blev precis som jag hade hoppats och jag lyckades med endast lite hjälp från dig (David) lösa CSSen och htmlen som jag ville ha den.
 
 **Vad var svårast?**
+
 Eftersom jag kastade mig in i mobile skapandet så fort som möjligt så råkade jag (specielt på varor.html) klanta till det så att det blev onödigt svårt att styla med css när jag skulle göra desktop. 
 
 # Vilka förställningar kan du göra?
