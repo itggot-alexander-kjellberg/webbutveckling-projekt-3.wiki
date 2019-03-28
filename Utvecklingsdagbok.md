@@ -1,5 +1,6 @@
 ### 2019-03-28 - Full utverdering
-#Vad blev jag stoltast över?
+**Vad blev jag stoltast över?**
+
 JavaScripten blev precis som jag hade hoppats och jag lyckades med endast lite hjälp från dig (David) lösa CSSen och htmlen som jag ville ha den.
 
 **Vad var svårast?**
