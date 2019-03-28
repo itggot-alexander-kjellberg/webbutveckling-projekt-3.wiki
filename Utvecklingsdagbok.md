@@ -2,12 +2,12 @@
 #Vad blev jag stoltast över?
 JavaScripten blev precis som jag hade hoppats och jag lyckades med endast lite hjälp från dig (David) lösa CSSen och htmlen som jag ville ha den.
 
-#Vad var svårast?
+# Vad var svårast?
 Eftersom jag kastade mig in i mobile skapandet så fort som möjligt så råkade jag (specielt på varor.html) klanta till det så att det blev onödigt svårt att styla med css när jag skulle göra desktop. 
 
-#Vilka förställningar kan du göra?
+# Vilka förställningar kan du göra?
 
-#Om du hade oöndligt med tid, vad skulle du då göra med din sida?
+# Om du hade oöndligt med tid, vad skulle du då göra med din sida?
 Jag skulle fixa mer content samt contenttext till desktop. Jag skulle göra så att när man zoomar ut i desktop så blir header alltid hela skärmens bredd men all wrapper osv blir samma fast utzoomat och inte en rörig gröt som det blir i nuläget.
 
 ### 2019-03-28
