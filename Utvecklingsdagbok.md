@@ -11,7 +11,7 @@ Eftersom jag kastade mig in i mobile skapandet så fort som möjligt så råkade
 
 **Om du hade oöndligt med tid, vad skulle du då göra med din sida?**
 
-Jag skulle fixa mer content samt contenttext till desktop. Jag skulle göra så att när man zoomar ut i desktop så blir header alltid hela skärmens bredd men all wrapper osv blir samma fast utzoomat och inte en rörig gröt som det blir i nuläget.
+Jag skulle fixa mer content samt contenttext till desktop. Jag skulle göra så att när man zoomar ut i desktop så blir header alltid hela skärmens bredd men all wrapper osv blir samma fast utzoomat och inte en rörig gröt som det blir i nuläget. Jag skulle också försöka dra ned mängden kod genom smarta classer osv. samt att istället för att skriva margin-bot/top/left/right så skulle jag sitäller skrivit margin: och sen alla värdena.
 
 ### 2019-03-28
 Allt är väl klart.
